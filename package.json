@@ -1,0 +1,7 @@
+{
+  "name": "sakhi-women-only-rides",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "node tests/smoke.test.js" },
+  "devDependencies": { "fake-indexeddb": "^6.2.8", "jsdom": "^31.0.1" }
+}
