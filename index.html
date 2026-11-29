@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sakhi – Women-only rides for students</title>
+<meta name="description" content="Sakhi is a women-only ride app for university students: verified riders, PIN match, live trip sharing and SOS.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="landing"><div class="aur"></div>
+<header class="lnav"><div class="lbrand"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#3A1259"/><path d="M24 7l14 5v11c0 9-6 15.500-14 19-8-3.500-14-10-14-19V12z" fill="none" stroke="#FFB627" stroke-width="2.400" stroke-linejoin="round"/><circle cx="20.500" cy="23" r="6.500" fill="none" stroke="#fff" stroke-width="2.200"/><circle cx="27.500" cy="23" r="6.500" fill="none" stroke="#fff" stroke-width="2.200"/><path d="M24 17.520A6.500 6.500 0 0 1 24 28.480A6.500 6.500 0 0 1 24 17.520z" fill="#E4005B"/></svg>Sakhi</div><nav><button onclick="goto('how')">How it works</button><button onclick="goto('feat')">Safety</button><button onclick="goto('go')">Get started</button></nav><div class="row"><button class="btn sec sm" onclick="launch('login')">Sign in</button><button class="btn sm" onclick="launch()">Launch app</button></div></header>
+<section class="lhero"><div class="lcopy"><span class="chip">Women-only · Lahore campuses</span><h1><span class="gr">Your ride.</span><br>Your circle.</h1><p id="rot" class="rot"></p><p class="mut" style="max-width:480px;font-size:17px">Verified women riders, a PIN you check before boarding, live trip sharing on WhatsApp and one-tap SOS. Built for university students.</p><div class="row" style="margin-top:26px;flex-wrap:wrap"><button class="btn" style="width:auto;padding:0 32px;min-height:54px" onclick="launch()">Get started</button><button class="btn sec" style="width:auto;padding:0 28px;min-height:54px" onclick="goto('how')">See how it works</button></div></div>
+<div class="lstage" id="lst"><svg class="route" viewBox="0 0 400 300"><path d="M20 270 C120 250 90 150 200 140 S330 80 380 20"/></svg><div class="lchw"><img src="assets/img/scoot.webp" alt="Sakhi on her scooter" onclick="hi()"></div><div class="fl f1 glass"><i data-i="shield"></i>Verified rider</div><div class="fl f2 glass"><i data-i="key"></i>PIN 4827</div><div class="fl f3 glass"><i data-i="pin"></i>Trip shared live</div><div id="bub" class="bub glass">Hi, I’m Sakhi. Tap me!</div></div></section>
+<div class="mq"><div><span>Verified women</span><span>PIN match</span><span>Live trip sharing</span><span>One-tap SOS</span><span>Fake call</span><span>After-dark guard</span><span>Verified women</span><span>PIN match</span><span>Live trip sharing</span><span>One-tap SOS</span><span>Fake call</span><span>After-dark guard</span></div></div>
+<section class="lsec" id="how"><h2 class="rv">Three steps to a safer ride</h2><div class="g3"><div class="lc glass rv"><span class="ib" data-i="user"></span><h3>1. Verify</h3><p>Create an account with your student email and add a trusted contact.</p></div><div class="lc glass rv"><span class="ib" data-i="key"></span><h3>2. Match and check the PIN</h3><p>Get a verified woman rider. She must say your ride PIN before you board.</p></div><div class="lc glass rv"><span class="ib" data-i="shield"></span><h3>3. Ride protected</h3><p>Your circle follows the trip. Check-ins and SOS stay with you.</p></div></div></section>
+<section class="lsec" id="feat"><h2 class="rv">Safety that is built in</h2><div class="g3">
+<button class="lc glass rv" onclick="launch()"><span class="ib" data-i="shield"></span><h3>Women only</h3><p>Women riders and drivers, verified students.</p></button>
+<button class="lc glass rv" onclick="launch()"><span class="ib" data-i="share"></span><h3>Live sharing</h3><p>Send a live trip link on WhatsApp or SMS.</p></button>
+<button class="lc glass rv" onclick="launch()"><span class="ib" data-i="moon"></span><h3>After-dark guard</h3><p>Uses real daylight data to lock safety on at night.</p></button>
+<button class="lc glass rv" onclick="launch()"><span class="ib" data-i="phone"></span><h3>Fake call</h3><p>A realistic incoming call to leave any situation.</p></button>
+<button class="lc glass rv" onclick="launch()"><span class="ib" data-i="route"></span><h3>Real routes</h3><p>Live OpenStreetMap routes and fares.</p></button>
+<button class="lc glass rv" onclick="launch()"><span class="ib" data-i="alert"></span><h3>One-tap SOS</h3><p>Alert your circle, call Police 15 or Rescue 1122.</p></button></div></section>
+<section class="lsec cta" id="go"><h2 class="rv">Ready for a safer ride?</h2><p class="mut rv" style="margin:8px 0 26px">Try the demo account, or create your own.</p><button class="btn rv" style="width:auto;padding:0 44px;min-height:56px;font-size:17px;display:inline-flex" onclick="launch()">Launch the app</button></section>
+<footer class="lf"><span>Team Sakhi · GDG on Campus COMSATS Lahore · Problem to Product 2026</span><span style="display:flex;gap:20px;flex-wrap:wrap"><button onclick="info('safety')">Safety guidelines</button><button onclick="info('verify')">How we verify</button><button onclick="info('privacy')">Privacy</button><a href="tel:15">Police 15</a><a href="tel:1122">Rescue 1122</a></span></footer></div>
+<div id="gm" class="gm" onclick="if(event.target===this)this.style.display='none'"></div>
+<script src="js/util.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>
