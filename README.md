@@ -41,4 +41,4 @@ python -m http.server 8000
 Open http://localhost:8000
 
 ## Credits
-Character artwork provided by the team. Code written with help from AI coding assistants (Claude), as the hackathon rules allow.
+Character artwork provided by the team. Code written with help from AI coding assistants , as the hackathon rules allow.
