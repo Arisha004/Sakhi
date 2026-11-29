@@ -1,0 +1,2 @@
+/* v2 home: greeting, map and welcome card. Replaced by the full home screen in ride.js (v3). */
+Object.assign(V,{home:()=>{const h=new Date().getHours(),g=h<12?'Good morning':h<18?'Good afternoon':'Good evening';return `<div class="scr col"><div><div class="mut" style="font-weight:600">${g}</div><div class="h1">${esc(S.u.name.split(' ')[0])}</div></div>${map(null,0)}<div class="card tip"><div class="im"><img src="${IM.wave}" alt=""></div><div class="t"><b>Welcome to Sakhi</b><small>You are signed in. Ride booking arrives in the next version.</small></div></div></div>`}});
