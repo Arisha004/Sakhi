@@ -10,6 +10,3 @@ function initLanding(){const L=$('#landing');$$('[data-i]').forEach(e=>e.innerHT
  const W=['Verified women drivers only','PIN match before you board','Live trip sharing on WhatsApp','After-dark guard, powered by daylight data'],rot=$('#rot');let k=0;const tick=()=>{rot.style.opacity=0;setTimeout(()=>{rot.textContent=W[k++%W.length];rot.style.opacity=1},350)};tick();setInterval(tick,2800)}
 
 initLanding();
-
-/* v1 placeholder: the app itself arrives in v2 (this function is replaced by the real one in js/app.js) */
-function launch(){const g=$('#gm');g.innerHTML='<div><h2 style="font-size:24px;font-weight:800;margin-bottom:12px">The app is coming next</h2><p style="color:var(--mut)">v1 is the landing page. Sign-up, login and the ride flow arrive in v2 and v3.</p><button class="btn" style="margin-top:20px" onclick="this.closest(\'.gm\').style.display=\'none\'">Close</button></div>';g.style.display='flex'}
