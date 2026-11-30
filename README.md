@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b><a href="https://YOUR-LIVE-LINK">Live demo</a></b> ·
+  <b><a href="https://guileless-muffin-7c99fb.netlify.app">Live demo</a></b> ·
   Demo login: <code>demo@students.demo.pk</code> / <code>sakhi123</code> ·
   GDG on Campus COMSATS Lahore
 </p>
