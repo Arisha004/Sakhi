@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="assets/logo-full.svg" alt="Sakhi" width="320">
 </p>
@@ -17,7 +18,7 @@
   GDG on Campus COMSATS Lahore
 </p>
 
-<p align="center"><img src="docs/screenshots/01-landing.png" alt="Sakhi landing page" width="860"></p>
+<p align="center"><img src="docs/01-landing.png" alt="Sakhi landing page" width="860"></p>
 
 ## Contents
 [The problem](#the-problem) · [The solution](#the-solution) · [Screenshots](#screenshots) · [Try it in 2 minutes](#try-it-in-2-minutes) · [What Sakhi adds](#what-sakhi-adds) · [How it works](#how-it-works) · [Database](#database) · [Real vs simulated](#real-vs-simulated) · [Tech stack](#tech-stack) · [Project structure](#project-structure) · [Run and deploy](#run-and-deploy) · [Tests](#tests) · [Validation](#validation) · [Limitations and roadmap](#limitations-and-roadmap) · [Credits](#credits)
@@ -47,7 +48,7 @@ Sakhi is a mobile-first web app where verified students ride only with women rid
 | SOS and Fake call | Alert your circle with your GPS location, call Police 15 or Rescue 1122, or trigger a realistic fake call |
 
 ## Screenshots
-<table><tr><td align="center"><img src="docs/screenshots/02-login.png" width="200" alt="Sign in or create an account"><br><sub>Sign in or create an account</sub></td><td align="center"><img src="docs/screenshots/03-home.png" width="200" alt="Home with live daylight status"><br><sub>Home with live daylight status</sub></td><td align="center"><img src="docs/screenshots/04-route-and-fare.png" width="200" alt="Real route, fare and after-dark guard"><br><sub>Real route, fare and after-dark guard</sub></td></tr><tr><td align="center"><img src="docs/screenshots/05-rider-pin.png" width="200" alt="Verified rider and ride PIN"><br><sub>Verified rider and ride PIN</sub></td><td align="center"><img src="docs/screenshots/06-trip.png" width="200" alt="Trip with route guard and SOS"><br><sub>Trip with route guard and SOS</sub></td><td align="center"><img src="docs/screenshots/07-safety-checkin.png" width="200" alt="Mid-ride safety check-in"><br><sub>Mid-ride safety check-in</sub></td></tr><tr><td align="center"><img src="docs/screenshots/08-arrival.png" width="200" alt="Arrival and rating"><br><sub>Arrival and rating</sub></td><td align="center"><img src="docs/screenshots/09-trips.png" width="200" alt="Trip history from the database"><br><sub>Trip history from the database</sub></td><td align="center"><img src="docs/screenshots/10-safety.png" width="200" alt="Your circle, fake call, location share, SOS"><br><sub>Your circle, fake call, location share, SOS</sub></td></tr></table>
+<table><tr><td align="center"><img src="docs/02-login.png" width="200" alt="Sign in or create an account"><br><sub>Sign in or create an account</sub></td><td align="center"><img src="docs/03-home.png" width="200" alt="Home with live daylight status"><br><sub>Home with live daylight status</sub></td><td align="center"><img src="docs/04-route-and-fare.png" width="200" alt="Real route, fare and after-dark guard"><br><sub>Real route, fare and after-dark guard</sub></td></tr><tr><td align="center"><img src="docs/05-rider-pin.png" width="200" alt="Verified rider and ride PIN"><br><sub>Verified rider and ride PIN</sub></td><td align="center"><img src="docs/06-trip.png" width="200" alt="Trip with route guard and SOS"><br><sub>Trip with route guard and SOS</sub></td><td align="center"><img src="docs/07-safety-checkin.png" width="200" alt="Mid-ride safety check-in"><br><sub>Mid-ride safety check-in</sub></td></tr><tr><td align="center"><img src="docs/08-arrival.png" width="200" alt="Arrival and rating"><br><sub>Arrival and rating</sub></td><td align="center"><img src="docs/09-trips.png" width="200" alt="Trip history from the database"><br><sub>Trip history from the database</sub></td><td align="center"><img src="docs/10-safety.png" width="200" alt="Your circle, fake call, location share, SOS"><br><sub>Your circle, fake call, location share, SOS</sub></td></tr></table>
 <sub>Captured from the app in an offline test browser, so the map shows the estimated-route fallback. With internet access it draws the live OpenStreetMap route.</sub>
 
 ## Try it in 2 minutes
